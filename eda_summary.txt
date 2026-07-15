@@ -1,0 +1,7 @@
+=== EDA SUMMARY ===
+Fear & Greed Index Range: 2018-02-01 00:00:00 to 2025-05-02 00:00:00
+Trader Data Range: 2023-03-28 00:00:00 to 2025-06-15 00:00:00
+Overlap Range: 2023-03-28 00:00:00 to 2025-02-19 00:00:00
+Unique Accounts: 32
+Unique Coins: 246
+Total Merged Trades: 184263

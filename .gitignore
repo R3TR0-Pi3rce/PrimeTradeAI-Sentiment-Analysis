@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large datasets
+# (Optional) You can uncomment these to exclude the raw data from GitHub
+# historical_data.csv
+# fear_greed_index.csv
+
+# IDE/System files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
